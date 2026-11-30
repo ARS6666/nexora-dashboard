@@ -1,76 +1,97 @@
-
 # NEXORA — SaaS Analytics Dashboard
 
-A modern, responsive SaaS analytics dashboard built with React.
-NEXORA provides a clean interface for monitoring revenue, managing orders, customers, products, and reviewing business analytics.
+A modern, responsive SaaS analytics dashboard designed to provide a clean and intuitive interface for managing business metrics, orders, customers, products, and settings.
 
-## Overview
+NEXORA is a frontend portfolio project focused on building a polished dashboard experience with reusable components, data visualization, responsive layouts, and interactive management pages.
 
-NEXORA is a frontend dashboard project designed to demonstrate modern React development, reusable UI components, responsive layouts, data visualization, and interactive management interfaces.
+## Preview
 
-The project features a premium dashboard design with a sidebar navigation, analytics charts, management tables, filters, search, and settings.
+### Dashboard
+
+![NEXORA Dashboard](public/screenshots/dashboard.png)
+
+### Analytics
+
+![NEXORA Analytics](public/screenshots/analytics.png)
+
+### Orders
+
+![NEXORA Orders](public/screenshots/orders.png)
+
+### Customers
+
+![NEXORA Customers](public/screenshots/customers.png)
+
+### Products
+
+![NEXORA Products](public/screenshots/products.png)
+
+### Settings
+
+![NEXORA Settings](public/screenshots/settings.png)
+
+---
 
 ## Features
 
-- **Dashboard Overview** — Revenue, orders, customers and performance metrics.
-- **Analytics** — Interactive charts and traffic source visualization.
-- **Order Management** — Search, status filtering and order overview.
-- **Customer Management** — Customer data, activity status and spending overview.
-- **Product Management** — Product inventory, stock status and category filtering.
-- **Settings** — Profile, notification preferences and appearance settings.
-- **Responsive Design** — Optimized layouts for desktop, tablet and mobile.
-- **Data Visualization** — Interactive charts powered by Recharts.
-- **Reusable Components** — Modular components and consistent UI patterns.
-- **CSV Export** — Export management data into CSV files.
+- **Dashboard Overview** — Business statistics, revenue charts, performance metrics, and recent orders.
+- **Analytics** — Revenue visualization, traffic insights, and business performance charts.
+- **Order Management** — Search, filter, and manage demo orders.
+- **Customer Management** — Browse and filter customer records.
+- **Product Management** — Product listings, stock indicators, categories, and filtering.
+- **Settings Page** — Profile, notifications, appearance preferences, and settings interface.
+- **Interactive Charts** — Visualized data using Recharts.
+- **Responsive Design** — Optimized for desktop, tablet, and mobile screens.
+- **Reusable Components** — Structured UI components designed for maintainability.
 
 ## Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| React | UI Development |
-| JavaScript | Application Logic |
-| Vite | Development & Build Tool |
-| React Router DOM | Navigation |
-| Recharts | Data Visualization |
-| Lucide React | Icons |
-| CSS | Styling & Responsive Layout |
+- React
+- JavaScript
+- Vite
+- React Router DOM
+- Recharts
+- Lucide React
+- CSS
 
 ## Pages
 
-- Dashboard
-- Analytics
-- Orders
-- Customers
-- Products
-- Settings
+| Page | Description |
+|---|---|
+| Dashboard | Overview of business metrics and recent activity |
+| Analytics | Charts and performance insights |
+| Orders | Order listing, search, and filters |
+| Customers | Customer directory and management interface |
+| Products | Product inventory and stock management |
+| Settings | Profile, preferences, and notification settings |
 
-## Installation
+## Getting Started
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ARS6666/NEXORA-SaaS-Analytics-Dashboard
+git clone https://github.com/ARS6666/nexora-dashboard.git
 ```
 
-Navigate to the project directory:
+### 2. Navigate to the project directory
 
 ```bash
 cd nexora-dashboard
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Build for production:
+### 5. Build for production
 
 ```bash
 npm run build
@@ -97,34 +118,28 @@ src/
 ├── styles/
 │   ├── global.css
 │   └── dashboard.css
-├── utils/
-│   └── exportCSV.js
 ├── App.jsx
 └── main.jsx
 ```
 
 ## Design
 
-- Modern SaaS interface
-- Clean dashboard layout
-- Purple accent color
-- Dark sidebar navigation
-- Responsive management tables
-- Interactive charts
-- Consistent typography and spacing
+NEXORA features a clean SaaS dashboard aesthetic with:
 
-## Data Disclaimer
+- Modern sidebar navigation
+- Minimalist interface
+- Purple accent color palette
+- Data-driven visualization
+- Responsive layout
+- Consistent spacing and typography
 
-NEXORA is a frontend portfolio project.
-The displayed analytics, customer information, orders and products are demo data and are not connected to a production backend.
+## Demo Data
 
-## Project Status
-
-Completed as a frontend portfolio project.
+This project currently uses sample data for demonstration purposes. It is a frontend-focused portfolio project and does not connect to a production backend or database.
 
 ## Author
 
-**Arshia Ghasemzadeh**
+**Arshia**
 
 Frontend Developer
 
@@ -132,4 +147,4 @@ Frontend Developer
 
 ---
 
-Built with React and a focus on modern UI design.
+*Built as a frontend development portfolio project.*
